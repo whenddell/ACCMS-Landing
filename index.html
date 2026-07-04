@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACCMS | Academic Credentials & Career Matching System</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Basic styles for vanilla animations */
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        .animate-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <div class="Landing-layout">
+        
+        <!-- NAVBAR -->
+        <nav class="Navbar-nav">
+            <div class="Navbar-container">
+                <a href="#" class="Navbar-logo">
+                    <span class="Navbar-logoIcon">A</span>
+                    <span class="Navbar-logoText">ACCMS</span>
+                </a>
+
+                <div class="Navbar-links">
+                    <a href="#features" class="Navbar-link">Features</a>
+                    <a href="#how-it-works" class="Navbar-link">How it Works</a>
+                    <a href="#benefits" class="Navbar-link">Benefits</a>
+                    <a href="#faq" class="Navbar-link">FAQs</a>
+                </div>
+
+                <div class="Navbar-actions">
+                    <a href="#" class="Navbar-loginBtn">Log in</a>
+                    <a href="#" class="Navbar-signupBtn">Get Started</a>
+                </div>
+            </div>
+        </nav>
+
+        <main class="Landing-main">
+            
+            <!-- HERO -->
+            <section class="Hero-hero">
+                <div class="Hero-container">
+                    <div class="Hero-content">
+                        <span class="Hero-badge">For Batangas State University Students</span>
+                        <h1 class="Hero-title">Your Academic Achievements, <span class="Hero-highlight">Verified and Matched.</span></h1>
+                        <p class="Hero-subtitle">
+                            A centralized platform for managing your academic credentials, 
+                            building a digital portfolio, and connecting with the right career opportunities.
+                        </p>
+                        <div class="Hero-ctaGroup">
+                            <a href="#" class="Hero-primaryBtn">
+                                Get Started <i data-lucide="arrow-right" class="Hero-btnIcon"></i>
+                            </a>
+                            <a href="#how-it-works" class="Hero-secondaryBtn">Learn More</a>
+                        </div>
+                        <div class="Hero-trustText">
+                            <i data-lucide="shield-check" class="Hero-trustIcon"></i>
+                            <span>Secure & Verified by Job Placement Office</span>
+                        </div>
+                    </div>
+                    
+                    <div class="Hero-visual animate-on-scroll">
+                        <div class="Hero-mockup">
+                            <div class="Hero-mockupHeader">
+                                <div class="Hero-dots">
+                                    <span></span><span></span><span></span>
+                                </div>
+                            </div>
+                            <div class="Hero-mockupBody">
+                                <div class="Hero-mockupCard">
+                                    <div class="Hero-mockupAvatar"></div>
+                                    <div class="Hero-mockupLines">
+                                        <div class="Hero-lineThick"></div>
+                                        <div class="Hero-lineThin"></div>
+                                    </div>
+                                    <div class="Hero-mockupBadge">
+                                        <i data-lucide="check-circle-2"></i> Verified
+                                    </div>
+                                </div>
+                                <div class="Hero-mockupRow">
+                                    <div class="Hero-mockupItem"></div>
+                                    <div class="Hero-mockupItem"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- HOW IT WORKS -->
+            <section class="HowItWorks-section" id="how-it-works">
+                <div class="HowItWorks-container">
+                    <div class="HowItWorks-header">
+                        <span class="HowItWorks-label">Simple Process</span>
+                        <h2 class="HowItWorks-title">How ACCMS Works</h2>
+                    </div>
+
+                    <div class="HowItWorks-grid">
+                        <div class="HowItWorks-step animate-on-scroll">
+                            <div class="HowItWorks-iconWrap">
+                                <i data-lucide="upload-cloud" class="HowItWorks-icon"></i>
+                                <span class="HowItWorks-stepNum">1</span>
+                            </div>
+                            <h3 class="HowItWorks-stepTitle">Upload Credentials</h3>
+                            <p class="HowItWorks-stepDesc">Securely upload your academic records, certificates, and achievements into the system.</p>
+                        </div>
+                        <div class="HowItWorks-step animate-on-scroll">
+                            <div class="HowItWorks-iconWrap">
+                                <i data-lucide="shield-check" class="HowItWorks-icon"></i>
+                                <span class="HowItWorks-stepNum">2</span>
+                            </div>
+                            <h3 class="HowItWorks-stepTitle">Get Verified</h3>
+                            <p class="HowItWorks-stepDesc">The Job Placement Office reviews and verifies your submitted credentials for authenticity.</p>
+                        </div>
+                        <div class="HowItWorks-step animate-on-scroll">
+                            <div class="HowItWorks-iconWrap">
+                                <i data-lucide="briefcase" class="HowItWorks-icon"></i>
+                                <span class="HowItWorks-stepNum">3</span>
+                            </div>
+                            <h3 class="HowItWorks-stepTitle">Get Matched</h3>
+                            <p class="HowItWorks-stepDesc">Receive personalized job recommendations based on your verified skills and profile.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FEATURE SHOWCASE -->
+            <section class="FeatureShowcase-section" id="features">
+                <!-- Smart Processing -->
+                <div class="FeatureShowcase-block grayBg animate-on-scroll">
+                    <div class="FeatureShowcase-inner">
+                        <div class="FeatureShowcase-textCol">
+                            <span class="FeatureShowcase-label">Smart Processing</span>
+                            <h2 class="FeatureShowcase-title">OCR Credential Recognition</h2>
+                            <p class="FeatureShowcase-desc">Automatically extract text and data from your uploaded certificates using our intelligent Optical Character Recognition (OCR) technology.</p>
+                            <ul class="FeatureShowcase-bullets">
+                                <li><i data-lucide="check-circle-2" class="FeatureShowcase-bulletIcon"></i> Faster credential processing</li>
+                                <li><i data-lucide="check-circle-2" class="FeatureShowcase-bulletIcon"></i> Automatic data extraction</li>
+                                <li><i data-lucide="check-circle-2" class="FeatureShowcase-bulletIcon"></i> Reduces manual data entry errors</li>
+                            </ul>
+                            <a href="#how-it-works" class="FeatureShowcase-cta">Learn more →</a>
+                        </div>
+                        <div class="FeatureShowcase-visualCol">
+                            <div class="FeatureShowcase-ocrWrapper">
+                                <div class="FeatureShowcase-docBg"></div>
+                                <div class="FeatureShowcase-scannerLine"></div>
+                                <div class="FeatureShowcase-extractedBox">
+                                    <i data-lucide="scan-text" class="FeatureShowcase-iconRed"></i>
+                                    <span>Text Extracted</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Digital Portfolio -->
+                <div class="FeatureShowcase-block animate-on-scroll">
+                    <div class="FeatureShowcase-inner reversed">
+                        <div class="FeatureShowcase-textCol">
+                            <span class="FeatureShowcase-label">Digital Portfolio</span>
+                            <h2 class="FeatureShowcase-title">Showcase Your Achievements</h2>
+                            <p class="FeatureShowcase-desc">Build a professional digital portfolio that highlights your academic journey, skills, and verified credentials to potential employers.</p>
+                            <ul class="FeatureShowcase-bullets">
+                                <li><i data-lucide="check-circle-2" class="FeatureShowcase-bulletIcon"></i> Auto-generated from verified credentials</li>
+                                <li><i data-lucide="check-circle-2" class="FeatureShowcase-bulletIcon"></i> Organized by skill categories</li>
+                                <li><i data-lucide="check-circle-2" class="FeatureShowcase-bulletIcon"></i> Shareable with partner companies</li>
+                            </ul>
+                            <a href="#how-it-works" class="FeatureShowcase-cta">Learn more →</a>
+                        </div>
+                        <div class="FeatureShowcase-visualCol">
+                            <div class="FeatureShowcase-mockup">
+                                <div class="FeatureShowcase-mockupHeader">
+                                    <div class="FeatureShowcase-mockupDots"><span></span><span></span><span></span></div>
+                                </div>
+                                <div class="FeatureShowcase-mockupBody">
+                                    <i data-lucide="award" class="FeatureShowcase-mockupIcon" style="width: 40px; height: 40px;"></i>
+                                    <div class="FeatureShowcase-mockupLines">
+                                        <div class="FeatureShowcase-lineThick"></div>
+                                        <div class="FeatureShowcase-lineThin"></div>
+                                        <div class="FeatureShowcase-lineThin" style="width: 60%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Career Matching -->
+                <div class="FeatureShowcase-block grayBg animate-on-scroll">
+                    <div class="FeatureShowcase-inner">
+                        <div class="FeatureShowcase-textCol">
+                            <span class="FeatureShowcase-label">Career Readiness</span>
+                            <h2 class="FeatureShowcase-title">Profile-Based Career Matching</h2>
+                            <p class="FeatureShowcase-desc">Graduating students receive algorithmically matched job recommendations based on their verified skills and academic background.</p>
+                            <ul class="FeatureShowcase-bullets">
+                                <li><i data-lucide="check-circle-2" class="FeatureShowcase-bulletIcon"></i> Matching score based on verified skills</li>
+                                <li><i data-lucide="check-circle-2" class="FeatureShowcase-bulletIcon"></i> Direct connection to partner companies</li>
+                                <li><i data-lucide="check-circle-2" class="FeatureShowcase-bulletIcon"></i> Available for graduating students only</li>
+                            </ul>
+                            <a href="#how-it-works" class="FeatureShowcase-cta">Learn more →</a>
+                        </div>
+                        <div class="FeatureShowcase-visualCol">
+                            <div class="FeatureShowcase-mockup">
+                                <div class="FeatureShowcase-mockupHeader">
+                                    <div class="FeatureShowcase-mockupDots"><span></span><span></span><span></span></div>
+                                </div>
+                                <div class="FeatureShowcase-mockupBody">
+                                    <i data-lucide="briefcase" class="FeatureShowcase-mockupIcon" style="width: 40px; height: 40px;"></i>
+                                    <div class="FeatureShowcase-mockupLines">
+                                        <div class="FeatureShowcase-lineThick"></div>
+                                        <div class="FeatureShowcase-lineThin"></div>
+                                        <div class="FeatureShowcase-lineThin" style="width: 60%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- WHY ACCMS -->
+            <section class="WhyACCMS-section" id="why">
+                <div class="WhyACCMS-container">
+                    <div class="WhyACCMS-header">
+                        <h2 class="WhyACCMS-title">Why Choose ACCMS?</h2>
+                        <p class="WhyACCMS-desc">Designed specifically for BatStateU students to bridge the gap between academic achievements and career opportunities.</p>
+                    </div>
+                    <div class="WhyACCMS-grid">
+                        <div class="WhyACCMS-card animate-on-scroll">
+                            <div class="WhyACCMS-iconWrap"><i data-lucide="lock" class="WhyACCMS-icon"></i></div>
+                            <h3>Secure & Centralized</h3>
+                            <p>Keep all your academic records safe in one verified platform.</p>
+                        </div>
+                        <div class="WhyACCMS-card animate-on-scroll">
+                            <div class="WhyACCMS-iconWrap"><i data-lucide="zap" class="WhyACCMS-icon"></i></div>
+                            <h3>Fast Verification</h3>
+                            <p>Direct integration with the JPO ensures quick credential approval.</p>
+                        </div>
+                        <div class="WhyACCMS-card animate-on-scroll">
+                            <div class="WhyACCMS-iconWrap"><i data-lucide="target" class="WhyACCMS-icon"></i></div>
+                            <h3>Targeted Opportunities</h3>
+                            <p>Only see job postings that actually match your skill profile.</p>
+                        </div>
+                        <div class="WhyACCMS-card animate-on-scroll">
+                            <div class="WhyACCMS-iconWrap"><i data-lucide="trending-up" class="WhyACCMS-icon"></i></div>
+                            <h3>Career Readiness</h3>
+                            <p>Track your portfolio completion and readiness for the job market.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- STATISTICS -->
+            <section class="Statistics-section">
+                <div class="Statistics-container">
+                    <div class="Statistics-grid">
+                        <div class="Statistics-stat animate-on-scroll">
+                            <h3 class="Statistics-number">10k+</h3>
+                            <p class="Statistics-label">Active Students</p>
+                        </div>
+                        <div class="Statistics-stat animate-on-scroll">
+                            <h3 class="Statistics-number">50k+</h3>
+                            <p class="Statistics-label">Verified Credentials</p>
+                        </div>
+                        <div class="Statistics-stat animate-on-scroll">
+                            <h3 class="Statistics-number">100+</h3>
+                            <p class="Statistics-label">Partner Companies</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CTA -->
+            <section class="CTA-section animate-on-scroll">
+                <div class="CTA-container">
+                    <div class="CTA-box">
+                        <h2 class="CTA-title">Ready to manage your credentials?</h2>
+                        <p class="CTA-desc">Join thousands of BatStateU students building their professional future today.</p>
+                        <div class="CTA-actions">
+                            <a href="#" class="CTA-primaryBtn">Create Account</a>
+                            <a href="#" class="CTA-secondaryBtn">Log in</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="Footer-footer">
+            <div class="Footer-container">
+                <div class="Footer-grid">
+                    <div class="Footer-brandCol">
+                        <div class="Footer-logo">
+                            <span class="Footer-logoIcon">A</span>
+                            <span class="Footer-logoText">ACCMS</span>
+                        </div>
+                        <p class="Footer-desc">
+                            A centralized web platform for Batangas State University students to manage academic credentials, 
+                            build a digital portfolio, and receive profile-based job recommendations.
+                        </p>
+                    </div>
+
+                    <div class="Footer-col">
+                        <h4 class="Footer-colTitle">System</h4>
+                        <ul class="Footer-links">
+                            <li><a href="#">Student Portal</a></li>
+                            <li><a href="#">JPO Dashboard</a></li>
+                            <li><a href="#">Company Portal</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="Footer-col">
+                        <h4 class="Footer-colTitle">Features</h4>
+                        <ul class="Footer-links">
+                            <li><a href="#how-it-works">Credential Verification</a></li>
+                            <li><a href="#features">Digital Portfolio</a></li>
+                            <li><a href="#benefits">Career Matching</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="Footer-col">
+                        <h4 class="Footer-colTitle">Resources</h4>
+                        <ul class="Footer-links">
+                            <li><a href="#faq">Help Center & FAQ</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="Footer-col">
+                        <h4 class="Footer-colTitle">Contact</h4>
+                        <ul class="Footer-links">
+                            <li><a href="mailto:jpo.malvar@g.batstate-u.edu.ph">jpo.malvar@g.batstate-u.edu.ph</a></li>
+                            <li><span>(043) 778-2170</span></li>
+                            <li><span>JPLPC Malvar Campus</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="Footer-bottom">
+                    <p>&copy; 2026 Academic Credentials & Career Matching System (ACCMS).</p>
+                    <p>Batangas State University TNEU &bull; Job Placement Office</p>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- MAIN JS FOR ANIMATIONS AND ICONS -->
+    <script src="./assets/js/main.js"></script>
+</body>
+</html>
