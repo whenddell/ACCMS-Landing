@@ -112,7 +112,7 @@ p {
   z-index: 100;
   background: var(--bg-white);
   border-bottom: 1px solid transparent;
-  transition: border-color 0.Navbar-2s, box-shadow 0.Navbar-2s;
+  transition: border-color 0.2s, box-shadow 0.2s;
 }
 
 .Navbar-scrolled {
@@ -149,14 +149,14 @@ p {
   align-items: center;
   justify-content: center;
   font-weight: 800;
-  font-size: 0.Navbar-9rem;
+  font-size: 0.9rem;
 }
 
 .Navbar-logoText {
-  font-size: 1.Navbar-2rem;
+  font-size: 1.2rem;
   font-weight: 800;
   color: var(--text-primary);
-  letter-spacing: -0.Navbar-5px;
+  letter-spacing: -0.5px;
 }
 
 /* Desktop links */
@@ -173,14 +173,14 @@ p {
 
 .Navbar-link {
   position: relative;
-  font-size: 0.Navbar-875rem;
+  font-size: 0.875rem;
   font-weight: 500;
   color: var(--text-secondary);
-  transition: color 0.Navbar-2s ease;
+  transition: color 0.2s ease;
   height: 100%;
   display: flex;
   align-items: center;
-  padding: 0 0.Navbar-25rem;
+  padding: 0 0.25rem;
 }
 
 .Navbar-link:hover {
@@ -208,7 +208,7 @@ p {
 .Navbar-actions {
   display: none;
   align-items: center;
-  gap: 0.Navbar-75rem;
+  gap: 0.75rem;
 }
 
 @media (min-width: 768px) {
@@ -216,23 +216,23 @@ p {
 }
 
 .Navbar-loginBtn {
-  font-size: 0.Navbar-875rem;
+  font-size: 0.875rem;
   font-weight: 600;
   color: var(--text-secondary);
-  padding: 0.Navbar-5rem 1rem;
-  transition: color 0.Navbar-15s;
+  padding: 0.5rem 1rem;
+  transition: color 0.15s;
 }
 
 .Navbar-loginBtn:hover { color: var(--text-primary); }
 
 .Navbar-signupBtn {
-  font-size: 0.Navbar-875rem;
+  font-size: 0.875rem;
   font-weight: 600;
   color: #fff;
   background: var(--bsu-red);
-  padding: 0.Navbar-5rem 1.Navbar-25rem;
+  padding: 0.5rem 1.25rem;
   border-radius: 8px;
-  box-shadow: 0 2px 8px rgba(160, 0, 0, 0.Navbar-2);
+  box-shadow: 0 2px 8px rgba(160, 0, 0, 0.2);
 }
 
 /* Burger */
@@ -257,20 +257,20 @@ p {
   height: 100vh;
   background: var(--bg-white);
   z-index: 100;
-  padding: 80px 1.Navbar-5rem 2rem;
+  padding: 80px 1.5rem 2rem;
   display: flex;
   flex-direction: column;
   gap: 1rem;
-  box-shadow: -4px 0 20px rgba(0,0,0,0.Navbar-08);
+  box-shadow: -4px 0 20px rgba(0,0,0,0.08);
 }
 
 .Navbar-mobileLink {
-  font-size: 1.Navbar-05rem;
+  font-size: 1.05rem;
   font-weight: 600;
   color: var(--text-primary);
-  padding: 0.Navbar-75rem 0;
+  padding: 0.75rem 0;
   border-bottom: 1px solid var(--border-light);
-  transition: color 0.Navbar-2s;
+  transition: color 0.2s;
 }
 
 .Navbar-activeMobileLink {
@@ -281,14 +281,14 @@ p {
   margin-top: auto;
   display: flex;
   flex-direction: column;
-  gap: 0.Navbar-75rem;
+  gap: 0.75rem;
 }
 
 .Navbar-mobileLogin,
 .Navbar-mobileSignup {
   display: block;
   text-align: center;
-  padding: 0.Navbar-875rem;
+  padding: 0.875rem;
   border-radius: var(--radius-sm);
   font-weight: 600;
 }
@@ -306,7 +306,7 @@ p {
 .Navbar-overlay {
   position: fixed;
   inset: 0;
-  background: rgba(0,0,0,0.Navbar-3);
+  background: rgba(0,0,0,0.3);
   z-index: 99;
 }
 
@@ -332,28 +332,28 @@ p {
 .Hero-text {
   display: flex;
   flex-direction: column;
-  gap: 1.Hero-25rem;
+  gap: 1.25rem;
 }
 
 .Hero-badge {
   display: inline-flex;
   align-items: center;
   width: fit-content;
-  font-size: 0.Hero-8rem;
+  font-size: 0.8rem;
   font-weight: 600;
   color: var(--bsu-red);
   background: var(--bsu-red-bg);
   padding: 6px 14px;
   border-radius: 20px;
-  letter-spacing: 0.Hero-2px;
+  letter-spacing: 0.2px;
 }
 
 .Hero-headline {
-  font-size: clamp(2rem, 3.Hero-5vw, 3rem);
+  font-size: clamp(2rem, 3.5vw, 3rem);
   font-weight: 800;
   color: var(--text-primary);
-  line-height: 1.Hero-15;
-  letter-spacing: -0.Hero-5px;
+  line-height: 1.15;
+  letter-spacing: -0.5px;
 }
 
 .Hero-accent {
@@ -361,16 +361,16 @@ p {
 }
 
 .Hero-desc {
-  font-size: 1.Hero-05rem;
+  font-size: 1.05rem;
   color: var(--text-secondary);
-  line-height: 1.Hero-7;
+  line-height: 1.7;
   max-width: 480px;
 }
 
 .Hero-btns {
   display: flex;
-  gap: 0.Hero-75rem;
-  padding-top: 0.Hero-5rem;
+  gap: 0.75rem;
+  padding-top: 0.5rem;
 }
 
 .Hero-btnPrimary {
@@ -379,11 +379,11 @@ p {
   gap: 6px;
   background: var(--bsu-red);
   color: #fff;
-  padding: 0.Hero-75rem 1.Hero-5rem;
+  padding: 0.75rem 1.5rem;
   border-radius: var(--radius-sm);
   font-weight: 600;
-  font-size: 0.Hero-925rem;
-  transition: background 0.Hero-15s, transform 0.Hero-15s;
+  font-size: 0.925rem;
+  transition: background 0.15s, transform 0.15s;
 }
 
 .Hero-btnPrimary:hover {
@@ -396,12 +396,12 @@ p {
   align-items: center;
   background: var(--bg-white);
   color: var(--text-primary);
-  padding: 0.Hero-75rem 1.Hero-5rem;
+  padding: 0.75rem 1.5rem;
   border-radius: var(--radius-sm);
   font-weight: 600;
-  font-size: 0.Hero-925rem;
+  font-size: 0.925rem;
   border: 1px solid var(--border-medium);
-  transition: background 0.Hero-15s, border-color 0.Hero-15s;
+  transition: background 0.15s, border-color 0.15s;
 }
 
 .Hero-btnSecondary:hover {
@@ -446,7 +446,7 @@ p {
 }
 
 .Hero-cardTitle {
-  font-size: 0.Hero-8rem;
+  font-size: 0.8rem;
   font-weight: 600;
   color: var(--text-secondary);
 }
@@ -475,13 +475,13 @@ p {
 }
 
 .Hero-statLabel {
-  font-size: 0.Hero-7rem;
+  font-size: 0.7rem;
   color: var(--text-tertiary);
   margin-bottom: 2px;
 }
 
 .Hero-statValue {
-  font-size: 1.Hero-4rem;
+  font-size: 1.4rem;
   font-weight: 700;
   color: var(--text-primary);
 }
@@ -491,7 +491,7 @@ p {
 .Hero-progressLabel {
   display: flex;
   justify-content: space-between;
-  font-size: 0.Hero-72rem;
+  font-size: 0.72rem;
   font-weight: 600;
   color: var(--text-primary);
 }
@@ -519,7 +519,7 @@ p {
   border: 1px solid var(--border-light);
   border-radius: var(--radius-sm);
   padding: 8px 14px;
-  font-size: 0.Hero-75rem;
+  font-size: 0.75rem;
   font-weight: 700;
   box-shadow: var(--shadow-md);
   animation: float 4s ease-in-out infinite;
@@ -545,7 +545,7 @@ p {
 
 /* Responsive */
 @media (max-width: 1024px) {
-  .Hero-container { gap: 2.Hero-5rem; }
+  .Hero-container { gap: 2.5rem; }
 }
 
 @media (max-width: 768px) {
@@ -578,24 +578,24 @@ p {
 
 .HowItWorks-header {
   text-align: center;
-  margin-bottom: 3.HowItWorks-5rem;
+  margin-bottom: 3.5rem;
 }
 
 .HowItWorks-label {
   display: block;
-  font-size: 0.HowItWorks-8rem;
+  font-size: 0.8rem;
   font-weight: 700;
   color: var(--bsu-red);
   text-transform: uppercase;
-  letter-spacing: 1.HowItWorks-5px;
-  margin-bottom: 0.HowItWorks-5rem;
+  letter-spacing: 1.5px;
+  margin-bottom: 0.5rem;
 }
 
 .HowItWorks-title {
-  font-size: clamp(1.HowItWorks-5rem, 2.HowItWorks-5vw, 2rem);
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
   font-weight: 800;
   color: var(--text-primary);
-  letter-spacing: -0.HowItWorks-3px;
+  letter-spacing: -0.3px;
 }
 
 /* Timeline — horizontal desktop */
@@ -648,11 +648,11 @@ p {
   display: flex;
   flex-direction: column;
   gap: 2px;
-  padding: 0 0.HowItWorks-5rem;
+  padding: 0 0.5rem;
 }
 
 .HowItWorks-stepNum {
-  font-size: 0.HowItWorks-65rem;
+  font-size: 0.65rem;
   font-weight: 700;
   color: var(--bsu-red);
   text-transform: uppercase;
@@ -660,15 +660,15 @@ p {
 }
 
 .HowItWorks-stepTitle {
-  font-size: 0.HowItWorks-9rem;
+  font-size: 0.9rem;
   font-weight: 700;
   color: var(--text-primary);
 }
 
 .HowItWorks-stepDesc {
-  font-size: 0.HowItWorks-78rem;
+  font-size: 0.78rem;
   color: var(--text-secondary);
-  line-height: 1.HowItWorks-4;
+  line-height: 1.4;
 }
 
 /* Vertical on mobile */
@@ -676,7 +676,7 @@ p {
   .HowItWorks-timeline {
     flex-direction: column;
     align-items: flex-start;
-    gap: 1.HowItWorks-5rem;
+    gap: 1.5rem;
     overflow-x: visible;
   }
 
@@ -740,42 +740,42 @@ p {
 .FeatureShowcase-textCol {
   display: flex;
   flex-direction: column;
-  gap: 0.FeatureShowcase-75rem;
+  gap: 0.75rem;
 }
 
 .FeatureShowcase-label {
-  font-size: 0.FeatureShowcase-78rem;
+  font-size: 0.78rem;
   font-weight: 700;
   color: var(--bsu-red);
   text-transform: uppercase;
-  letter-spacing: 1.FeatureShowcase-5px;
+  letter-spacing: 1.5px;
 }
 
 .FeatureShowcase-title {
-  font-size: clamp(1.FeatureShowcase-5rem, 2.FeatureShowcase-5vw, 2rem);
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
   font-weight: 800;
   color: var(--text-primary);
-  letter-spacing: -0.FeatureShowcase-3px;
+  letter-spacing: -0.3px;
 }
 
 .FeatureShowcase-desc {
-  font-size: 0.FeatureShowcase-95rem;
+  font-size: 0.95rem;
   color: var(--text-secondary);
-  line-height: 1.FeatureShowcase-7;
+  line-height: 1.7;
 }
 
 .FeatureShowcase-bullets {
   display: flex;
   flex-direction: column;
-  gap: 0.FeatureShowcase-6rem;
-  margin-top: 0.FeatureShowcase-25rem;
+  gap: 0.6rem;
+  margin-top: 0.25rem;
 }
 
 .FeatureShowcase-bullets li {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 0.FeatureShowcase-9rem;
+  font-size: 0.9rem;
   font-weight: 500;
   color: var(--text-primary);
 }
@@ -786,14 +786,14 @@ p {
 }
 
 .FeatureShowcase-cta {
-  font-size: 0.FeatureShowcase-9rem;
+  font-size: 0.9rem;
   font-weight: 600;
   color: var(--bsu-red);
-  margin-top: 0.FeatureShowcase-5rem;
-  transition: opacity 0.FeatureShowcase-15s;
+  margin-top: 0.5rem;
+  transition: opacity 0.15s;
 }
 
-.FeatureShowcase-cta:hover { opacity: 0.FeatureShowcase-7; }
+.FeatureShowcase-cta:hover { opacity: 0.7; }
 
 /* Visual mockup */
 .FeatureShowcase-visualCol {
@@ -829,16 +829,16 @@ p {
 }
 
 .FeatureShowcase-mockupBody {
-  padding: 2.FeatureShowcase-5rem;
+  padding: 2.5rem;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 1.FeatureShowcase-5rem;
+  gap: 1.5rem;
 }
 
 .FeatureShowcase-mockupIcon {
   color: var(--bsu-red);
-  opacity: 0.FeatureShowcase-3;
+  opacity: 0.3;
 }
 
 .FeatureShowcase-mockupLines {
@@ -910,8 +910,8 @@ p {
   right: 10%;
   height: 2px;
   background: var(--bsu-red);
-  box-shadow: 0 0 15px 4px rgba(160, 0, 0, 0.FeatureShowcase-4);
-  animation: scan 2.FeatureShowcase-5s ease-in-out infinite alternate;
+  box-shadow: 0 0 15px 4px rgba(160, 0, 0, 0.4);
+  animation: scan 2.5s ease-in-out infinite alternate;
   z-index: 2;
 }
 
@@ -924,9 +924,9 @@ p {
   position: absolute;
   bottom: 20px;
   right: 20px;
-  background: rgba(255, 255, 255, 0.FeatureShowcase-95);
+  background: rgba(255, 255, 255, 0.95);
   backdrop-filter: blur(8px);
-  padding: 0.FeatureShowcase-75rem 1rem;
+  padding: 0.75rem 1rem;
   border-radius: 8px;
   border: 1px solid var(--border-light);
   box-shadow: var(--shadow-md);
@@ -934,7 +934,7 @@ p {
   align-items: center;
   gap: 8px;
   font-weight: 700;
-  font-size: 0.FeatureShowcase-85rem;
+  font-size: 0.85rem;
   color: var(--text-primary);
   z-index: 3;
   animation: floatExtracted 4s ease-in-out infinite;
@@ -953,7 +953,7 @@ p {
 @media (max-width: 768px) {
   .FeatureShowcase-inner {
     grid-template-columns: 1fr;
-    gap: 2.FeatureShowcase-5rem;
+    gap: 2.5rem;
   }
 
   .FeatureShowcase-reversed .FeatureShowcase-inner {
@@ -983,25 +983,25 @@ p {
 
 .WhyACCMS-label {
   display: block;
-  font-size: 0.WhyACCMS-78rem;
+  font-size: 0.78rem;
   font-weight: 700;
   color: var(--bsu-red);
   text-transform: uppercase;
-  letter-spacing: 1.WhyACCMS-5px;
-  margin-bottom: 0.WhyACCMS-5rem;
+  letter-spacing: 1.5px;
+  margin-bottom: 0.5rem;
 }
 
 .WhyACCMS-title {
-  font-size: clamp(1.WhyACCMS-5rem, 2.WhyACCMS-5vw, 2rem);
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
   font-weight: 800;
   color: var(--text-primary);
-  letter-spacing: -0.WhyACCMS-3px;
+  letter-spacing: -0.3px;
 }
 
 .WhyACCMS-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 1.WhyACCMS-5rem;
+  gap: 1.5rem;
 }
 
 .WhyACCMS-card {
@@ -1010,7 +1010,7 @@ p {
   border-top: 4px solid transparent;
   border-radius: var(--radius-lg);
   padding: 2rem;
-  transition: transform 0.WhyACCMS-2s, box-shadow 0.WhyACCMS-2s;
+  transition: transform 0.2s, box-shadow 0.2s;
 }
 
 .WhyACCMS-card:hover {
@@ -1029,16 +1029,16 @@ p {
 }
 
 .WhyACCMS-cardTitle {
-  font-size: 1.WhyACCMS-05rem;
+  font-size: 1.05rem;
   font-weight: 700;
   color: var(--text-primary);
-  margin-bottom: 0.WhyACCMS-5rem;
+  margin-bottom: 0.5rem;
 }
 
 .WhyACCMS-cardDesc {
-  font-size: 0.WhyACCMS-9rem;
+  font-size: 0.9rem;
   color: var(--text-secondary);
-  line-height: 1.WhyACCMS-6;
+  line-height: 1.6;
 }
 
 @media (max-width: 640px) {
@@ -1065,33 +1065,33 @@ p {
 
 .BenefitsSection-label {
   display: block;
-  font-size: 0.BenefitsSection-78rem;
+  font-size: 0.78rem;
   font-weight: 700;
   color: var(--bsu-red);
   text-transform: uppercase;
-  letter-spacing: 1.BenefitsSection-5px;
-  margin-bottom: 0.BenefitsSection-5rem;
+  letter-spacing: 1.5px;
+  margin-bottom: 0.5rem;
 }
 
 .BenefitsSection-title {
-  font-size: clamp(1.BenefitsSection-5rem, 2.BenefitsSection-5vw, 2rem);
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
   font-weight: 800;
   color: var(--text-primary);
-  letter-spacing: -0.BenefitsSection-3px;
+  letter-spacing: -0.3px;
 }
 
 .BenefitsSection-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 1.BenefitsSection-25rem;
+  gap: 1.25rem;
 }
 
 .BenefitsSection-card {
   background: var(--bg-white);
   border: 1px solid var(--border-light);
   border-radius: var(--radius-lg);
-  padding: 1.BenefitsSection-75rem;
-  transition: transform 0.BenefitsSection-2s, box-shadow 0.BenefitsSection-2s;
+  padding: 1.75rem;
+  transition: transform 0.2s, box-shadow 0.2s;
 }
 
 .BenefitsSection-card:hover {
@@ -1112,16 +1112,16 @@ p {
 }
 
 .BenefitsSection-cardTitle {
-  font-size: 0.BenefitsSection-95rem;
+  font-size: 0.95rem;
   font-weight: 700;
   color: var(--text-primary);
-  margin-bottom: 0.BenefitsSection-4rem;
+  margin-bottom: 0.4rem;
 }
 
 .BenefitsSection-cardDesc {
-  font-size: 0.BenefitsSection-85rem;
+  font-size: 0.85rem;
   color: var(--text-secondary);
-  line-height: 1.BenefitsSection-6;
+  line-height: 1.6;
 }
 
 @media (max-width: 1024px) {
@@ -1147,24 +1147,24 @@ p {
 
 .Statistics-header {
   text-align: center;
-  margin-bottom: 3.Statistics-5rem;
+  margin-bottom: 3.5rem;
 }
 
 .Statistics-label {
   display: block;
-  font-size: 0.Statistics-78rem;
+  font-size: 0.78rem;
   font-weight: 700;
   color: var(--bsu-red);
   text-transform: uppercase;
-  letter-spacing: 1.Statistics-5px;
-  margin-bottom: 0.Statistics-5rem;
+  letter-spacing: 1.5px;
+  margin-bottom: 0.5rem;
 }
 
 .Statistics-title {
-  font-size: clamp(1.Statistics-5rem, 2.Statistics-5vw, 2rem);
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
   font-weight: 800;
   color: var(--text-primary);
-  letter-spacing: -0.Statistics-3px;
+  letter-spacing: -0.3px;
 }
 
 .Statistics-grid {
@@ -1182,8 +1182,8 @@ p {
 
 .Statistics-iconWrap {
   color: var(--bsu-red);
-  margin-bottom: 1.Statistics-25rem;
-  opacity: 0.Statistics-8;
+  margin-bottom: 1.25rem;
+  opacity: 0.8;
 }
 
 .Statistics-statValue {
@@ -1191,13 +1191,13 @@ p {
   font-weight: 800;
   color: var(--text-primary);
   line-height: 1;
-  margin-bottom: 0.Statistics-5rem;
+  margin-bottom: 0.5rem;
   font-feature-settings: "tnum";
   font-variant-numeric: tabular-nums;
 }
 
 .Statistics-statLabel {
-  font-size: 0.Statistics-95rem;
+  font-size: 0.95rem;
   font-weight: 500;
   color: var(--text-secondary);
 }
@@ -1207,7 +1207,7 @@ p {
 }
 
 @media (max-width: 640px) {
-  .Statistics-grid { grid-template-columns: 1fr; gap: 2.Statistics-5rem; }
+  .Statistics-grid { grid-template-columns: 1fr; gap: 2.5rem; }
 }
 
 
@@ -1225,24 +1225,24 @@ p {
 
 .FAQ-header {
   text-align: center;
-  margin-bottom: 3.FAQ-5rem;
+  margin-bottom: 3.5rem;
 }
 
 .FAQ-label {
   display: block;
-  font-size: 0.FAQ-78rem;
+  font-size: 0.78rem;
   font-weight: 700;
   color: var(--bsu-red);
   text-transform: uppercase;
-  letter-spacing: 1.FAQ-5px;
-  margin-bottom: 0.FAQ-5rem;
+  letter-spacing: 1.5px;
+  margin-bottom: 0.5rem;
 }
 
 .FAQ-title {
-  font-size: clamp(1.FAQ-5rem, 2.FAQ-5vw, 2rem);
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
   font-weight: 800;
   color: var(--text-primary);
-  letter-spacing: -0.FAQ-3px;
+  letter-spacing: -0.3px;
 }
 
 .FAQ-faqList {
@@ -1256,7 +1256,7 @@ p {
   border: 1px solid var(--border-medium);
   border-radius: var(--radius-md);
   overflow: hidden;
-  transition: border-color 0.FAQ-2s, box-shadow 0.FAQ-2s;
+  transition: border-color 0.2s, box-shadow 0.2s;
 }
 
 .FAQ-faqItem:hover {
@@ -1272,7 +1272,7 @@ p {
   width: 100%;
   background: none;
   border: none;
-  padding: 1.FAQ-25rem 1.FAQ-5rem;
+  padding: 1.25rem 1.5rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -1281,7 +1281,7 @@ p {
 }
 
 .FAQ-faqQuestion {
-  font-size: 1.FAQ-05rem;
+  font-size: 1.05rem;
   font-weight: 600;
   color: var(--text-primary);
   padding-right: 1rem;
@@ -1289,7 +1289,7 @@ p {
 
 .FAQ-icon {
   color: var(--text-secondary);
-  transition: transform 0.FAQ-3s;
+  transition: transform 0.3s;
   flex-shrink: 0;
 }
 
@@ -1303,10 +1303,10 @@ p {
 }
 
 .FAQ-faqAnswer {
-  padding: 0 1.FAQ-5rem 1.FAQ-25rem;
-  font-size: 0.FAQ-95rem;
+  padding: 0 1.5rem 1.25rem;
+  font-size: 0.95rem;
   color: var(--text-secondary);
-  line-height: 1.FAQ-6;
+  line-height: 1.6;
 }
 
 
@@ -1324,7 +1324,7 @@ p {
 
 .CTA-banner {
   background: linear-gradient(135deg, var(--bsu-red-bg), #FFFFFF);
-  border: 1px solid rgba(160, 0, 0, 0.CTA-1);
+  border: 1px solid rgba(160, 0, 0, 0.1);
   border-radius: 24px;
   padding: 4rem 2rem;
   text-align: center;
@@ -1339,7 +1339,7 @@ p {
   inset: 0;
   background-image: radial-gradient(var(--bsu-red) 1px, transparent 1px);
   background-size: 20px 20px;
-  opacity: 0.CTA-03;
+  opacity: 0.03;
   pointer-events: none;
 }
 
@@ -1350,21 +1350,21 @@ p {
   margin: 0 auto;
   display: flex;
   flex-direction: column;
-  gap: 1.CTA-25rem;
+  gap: 1.25rem;
 }
 
 .CTA-headline {
-  font-size: clamp(2rem, 3vw, 2.CTA-5rem);
+  font-size: clamp(2rem, 3vw, 2.5rem);
   font-weight: 800;
   color: var(--text-primary);
-  letter-spacing: -0.CTA-5px;
-  line-height: 1.CTA-2;
+  letter-spacing: -0.5px;
+  line-height: 1.2;
 }
 
 .CTA-subtext {
-  font-size: 1.CTA-05rem;
+  font-size: 1.05rem;
   color: var(--text-secondary);
-  line-height: 1.CTA-6;
+  line-height: 1.6;
 }
 
 .CTA-btns {
@@ -1381,11 +1381,11 @@ p {
   gap: 6px;
   background: var(--bsu-red);
   color: #FFFFFF;
-  padding: 0.CTA-875rem 1.CTA-75rem;
+  padding: 0.875rem 1.75rem;
   border-radius: var(--radius-sm);
   font-weight: 600;
   font-size: 1rem;
-  transition: background 0.CTA-2s, transform 0.CTA-2s;
+  transition: background 0.2s, transform 0.2s;
 }
 
 .CTA-btnPrimary:hover {
@@ -1398,12 +1398,12 @@ p {
   align-items: center;
   background: #FFFFFF;
   color: var(--text-primary);
-  padding: 0.CTA-875rem 1.CTA-75rem;
+  padding: 0.875rem 1.75rem;
   border-radius: var(--radius-sm);
   font-weight: 600;
   font-size: 1rem;
   border: 1px solid var(--border-medium);
-  transition: background 0.CTA-2s, border-color 0.CTA-2s;
+  transition: background 0.2s, border-color 0.2s;
 }
 
 .CTA-btnSecondary:hover {
@@ -1412,7 +1412,7 @@ p {
 }
 
 @media (max-width: 640px) {
-  .CTA-banner { padding: 3rem 1.CTA-5rem; }
+  .CTA-banner { padding: 3rem 1.5rem; }
   .CTA-btns { flex-direction: column; }
   .CTA-btnPrimary, .CTA-btnSecondary { width: 100%; justify-content: center; }
 }
@@ -1441,7 +1441,7 @@ p {
 .Footer-brandCol {
   display: flex;
   flex-direction: column;
-  gap: 1.Footer-25rem;
+  gap: 1.25rem;
 }
 
 .Footer-logo {
@@ -1460,39 +1460,39 @@ p {
   align-items: center;
   justify-content: center;
   font-weight: 800;
-  font-size: 0.Footer-8rem;
+  font-size: 0.8rem;
 }
 
 .Footer-logoText {
-  font-size: 1.Footer-2rem;
+  font-size: 1.2rem;
   font-weight: 800;
   color: #FFFFFF;
-  letter-spacing: -0.Footer-5px;
+  letter-spacing: -0.5px;
 }
 
 .Footer-desc {
-  font-size: 0.Footer-9rem;
-  line-height: 1.Footer-6;
+  font-size: 0.9rem;
+  line-height: 1.6;
   max-width: 300px;
 }
 
 .Footer-colTitle {
   color: #FFFFFF;
-  font-size: 0.Footer-9rem;
+  font-size: 0.9rem;
   font-weight: 600;
-  margin-bottom: 1.Footer-25rem;
+  margin-bottom: 1.25rem;
 }
 
 .Footer-links {
   display: flex;
   flex-direction: column;
-  gap: 0.Footer-875rem;
+  gap: 0.875rem;
 }
 
 .Footer-links a, .Footer-links span {
-  font-size: 0.Footer-9rem;
+  font-size: 0.9rem;
   color: var(--text-tertiary);
-  transition: color 0.Footer-15s;
+  transition: color 0.15s;
 }
 
 .Footer-links a:hover {
@@ -1500,12 +1500,12 @@ p {
 }
 
 .Footer-bottom {
-  border-top: 1px solid rgba(255, 255, 255, 0.Footer-1);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
   padding-top: 30px;
   display: flex;
   flex-direction: column;
-  gap: 0.Footer-5rem;
-  font-size: 0.Footer-85rem;
+  gap: 0.5rem;
+  font-size: 0.85rem;
   text-align: center;
 }
 
@@ -1520,7 +1520,7 @@ p {
 @media (max-width: 1024px) {
   .Footer-grid {
     grid-template-columns: 1fr 1fr;
-    gap: 2.Footer-5rem;
+    gap: 2.5rem;
   }
   .Footer-brandCol {
     grid-column: 1 / -1;
